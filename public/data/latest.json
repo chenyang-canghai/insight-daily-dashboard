@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "id": "daily-2026-12-01",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T19:51:06+08:00",
+  "id": "daily-2026-12-03",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:51:06+08:00",
   "timezone": "Asia/Shanghai",
   "source_ids": [
     "akshare",
@@ -12,17 +12,17 @@
     "ndrc-news",
     "system-original"
   ],
-  "content_hash": "eaf94ba267cffe7ef10fa27c131a578a11d91c3bc4d0f760600367fa8dc6bb28",
+  "content_hash": "fed04e52557cea57ad23ad673e19230e669e123b184b76119519f91c74228fa4",
   "generation_status": "partial",
   "validation_errors": [],
-  "title": "2026-12-01 每日研判与公考学习看板",
-  "overview": "真实公开来源日报：本期新增 4 条、持续跟踪 4 条，并提供 8 条有正文或官方摘要支撑的深度剖析；另含 A 股风险复盘与 8 道轮换原创练习。",
+  "title": "2026-12-03 每日研判与公考学习看板",
+  "overview": "真实公开来源日报：8 条新闻索引、8 条证据驱动的逻辑拆解、A 股风险复盘与 8 道原创公考练习。",
   "is_demo": false,
   "task_statuses": [
     {
       "module": "exam",
       "scheduled_time": "06:45",
-      "last_run": "2026-12-01T19:12:12+08:00",
+      "last_run": "2026-12-03T01:51:06+08:00",
       "status": "success",
       "freshness": "fresh",
       "message": "原创练习已生成并校验"
@@ -31,9 +31,9 @@
       "module": "news",
       "scheduled_time": "07:15",
       "last_run": "2026-12-01T19:51:06+08:00",
-      "status": "success",
-      "freshness": "fresh",
-      "message": "本期新增 4 条，持续跟踪 4 条，其中 8 条具备深度剖析证据；均来自官方公开来源"
+      "status": "stale",
+      "freshness": "stale",
+      "message": "沿用上一期数据，等待本模块更新"
     },
     {
       "module": "market",
@@ -1344,25 +1344,25 @@
   },
   "exam": {
     "schema_version": "1.0.0",
-    "id": "exam-2026-12-01",
-    "date": "2026-12-01",
-    "generated_at": "2026-12-01T19:12:12+08:00",
+    "id": "exam-2026-12-03",
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T01:51:06+08:00",
     "timezone": "Asia/Shanghai",
     "source_ids": [
       "system-original"
     ],
-    "content_hash": "d70b0f6150aef36ef067e904510d4fee6c358dab75b25fbf63e28cb12a6fc87f",
+    "content_hash": "219c1d4577d7b6be272cc673cde02a70c3690d94dd53e5a155e1acb91e1cdd39",
     "generation_status": "success",
     "validation_errors": [],
     "questions": [
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-1",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-1",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "2cb50baa54384a7e2e6bb5c9dfd180813c3da06f5b6d2560b8514eddbf0b50c1",
+        "content_hash": "5219225ef5053696396aafdbeca767137b8a05592d3745fcce516a317df58f75",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1379,29 +1379,29 @@
         "is_demo": false,
         "question_type": "言语理解",
         "difficulty": "基础",
-        "stem": "发展乡村数字产业，既不能照搬城市模式，也不能只建平台不管运营。填入横线处最恰当的是：项目建设应当____。",
+        "stem": "释放数据要素价值，既要让数据在合规前提下流动起来，也要让数据真正进入生产和治理场景。填入横线处最恰当的是：数据开发利用要____。",
         "options": {
-          "A": "追求设备配置最高",
-          "B": "因地制宜并重视长期运营",
-          "C": "取消农户线下参与",
-          "D": "以平台数量评价成效"
+          "A": "只重数量、不问质量",
+          "B": "兼顾规范流通与场景应用",
+          "C": "完全排斥市场主体参与",
+          "D": "以重复建设扩大规模"
         },
         "correct_answer": "B",
-        "explanation": "不照搬要求因地制宜，不只建设要求关注运营，B 准确概括。",
-        "fastest_method": "将两个否定句分别转成正面要求。",
+        "explanation": "文段强调合规流动与实际应用两个方面，B 完整对应。",
+        "fastest_method": "把‘流动’和‘应用’两个关键词同时纳入答案。",
         "traps": [
-          "把建设投入误作项目成效"
+          "只概括其中一个方面"
         ],
         "suggested_seconds": 60
       },
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-2",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-2",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "855532a5afc6697841c17ddc90e553b6d52ea80cf92dc829d1bde66cc967f3d7",
+        "content_hash": "89fc6f3e18aedb7905e8d432826a284b2629fd57481570237ad9e658a8466d99",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1418,16 +1418,16 @@
         "is_demo": false,
         "question_type": "判断推理",
         "difficulty": "中等",
-        "stem": "某基层试点只有同时完成风险评估和人员培训，才能扩大实施范围。现试点已扩大实施范围。由此一定可以推出：",
+        "stem": "某政务应用只有同时通过个人信息保护评估和数据授权审查，才能正式上线。现该应用已正式上线。由此一定可以推出：",
         "options": {
-          "A": "只完成了风险评估",
-          "B": "只完成了人员培训",
+          "A": "只完成了个人信息保护评估",
+          "B": "只完成了数据授权审查",
           "C": "两项前置条件均已完成",
-          "D": "扩大实施范围一定成功"
+          "D": "正式上线一定成功"
         },
         "correct_answer": "C",
-        "explanation": "‘只有 A 且 B，才 C’表示 C→A 且 B；已扩大实施范围可推出两项前置条件均完成。",
-        "fastest_method": "把‘只有……才……’写成：扩大实施范围→两项条件。",
+        "explanation": "‘只有 A 且 B，才 C’表示 C→A 且 B；已正式上线可推出两项前置条件均完成。",
+        "fastest_method": "把‘只有……才……’写成：正式上线→两项条件。",
         "traps": [
           "把必要条件方向写反"
         ],
@@ -1435,12 +1435,12 @@
       },
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-3",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-3",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "f4d9566f016fb45371d714f351cb6003d4f234a2ef57e2a0602ea2356f8bc896",
+        "content_hash": "1afbc9c7815bec9e49327a37dd046d90712ab87337b5c65205b8f508dde16dd5",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1457,15 +1457,15 @@
         "is_demo": false,
         "question_type": "数量关系",
         "difficulty": "中等",
-        "stem": "某学习小组 5 天共完成 65 道题，若每天完成题数相同，则平均每天完成多少道？",
+        "stem": "某学习小组 5 天共完成 75 道题，若每天完成题数相同，则平均每天完成多少道？",
         "options": {
-          "A": "11",
-          "B": "12",
-          "C": "13",
-          "D": "14"
+          "A": "13",
+          "B": "14",
+          "C": "15",
+          "D": "16"
         },
         "correct_answer": "C",
-        "explanation": "65÷5=13。",
+        "explanation": "75÷5=15。",
         "fastest_method": "总量直接除以天数。",
         "traps": [
           "把总量与日均量混淆"
@@ -1474,12 +1474,12 @@
       },
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-4",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-4",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "8638d1b1e56828f392147a53b7dcf6c4d20e6448240e5f03a8834fadc900faba",
+        "content_hash": "f5ccfa1fe795c188bb612e1a1265a30d65ca26ff889071b0bfffed27083d78b4",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1496,15 +1496,15 @@
         "is_demo": false,
         "question_type": "资料分析",
         "difficulty": "基础",
-        "stem": "某项目单位能耗由 80 变为 68，降幅为：",
+        "stem": "某事项平均办理时间由 12 变为 9，降幅为：",
         "options": {
-          "A": "10%",
-          "B": "15%",
-          "C": "20%",
-          "D": "25%"
+          "A": "20%",
+          "B": "25%",
+          "C": "30%",
+          "D": "35%"
         },
         "correct_answer": "B",
-        "explanation": "降幅=|68-80|÷80=15%，分母为基期值。",
+        "explanation": "降幅=|9-12|÷12=25%，分母为基期值。",
         "fastest_method": "先求变化量，再除以变化前的基期值。",
         "traps": [
           "错用报告期数值作分母"
@@ -1513,12 +1513,12 @@
       },
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-5",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-5",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "3e5303c40f56a8abef638dd87044af7bc93da7db5e4cc9c949e70331f2f3faa2",
+        "content_hash": "e5c3f8866e3e5abe231998925576d5aad694f3260d3bd31832ccfd4ee498e095",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1535,29 +1535,29 @@
         "is_demo": false,
         "question_type": "常识判断",
         "difficulty": "中等",
-        "stem": "下列做法中，最符合绿色发展理念的是：",
+        "stem": "下列做法中，最有利于增强乡村产业内生发展能力的是：",
         "options": {
-          "A": "先污染后治理",
-          "B": "只追求短期产量",
-          "C": "把资源节约和污染防治纳入生产全过程",
-          "D": "以停止发展代替绿色转型"
+          "A": "长期依赖一次性补贴",
+          "B": "只建设展示项目",
+          "C": "培育本地人才并完善利益联结机制",
+          "D": "照搬其他地区产业模式"
         },
         "correct_answer": "C",
-        "explanation": "绿色发展强调全过程节约资源、减少污染，并非不要发展。",
-        "fastest_method": "识别‘全过程’和‘发展与保护统一’。",
+        "explanation": "内生能力来自本地人才、组织和可持续利益机制，而不是短期外部投入。",
+        "fastest_method": "抓住‘内生’对应本地能力和长效机制。",
         "traps": [
-          "把绿色发展理解为停止生产"
+          "把外部输血当成持续造血"
         ],
         "suggested_seconds": 60
       },
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-6",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-6",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "7ddb83f83eff63e4fa9eb1bdbc01457ac816d246462c177c3007bd16e12ecb26",
+        "content_hash": "36422fc7f5e0ec97476dac92776de7de4c2a25367fd446efb54cb0045fc5702b",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1574,12 +1574,12 @@
         "is_demo": false,
         "question_type": "判断推理",
         "difficulty": "进阶",
-        "stem": "如果就业培训产生所定义的效果，则就业率提高或岗位稳定性改善。现观察到就业率未提高且岗位稳定性未改善，可以推出：",
+        "stem": "如果数据治理措施有效，则重复填报减少或数据准确率提高。现观察到重复填报未减少且数据准确率未提高，可以推出：",
         "options": {
-          "A": "就业培训一定很多",
-          "B": "就业培训未产生题干所定义的有效结果",
-          "C": "培训对象没有参加学习",
-          "D": "岗位数量一定减少"
+          "A": "数据治理措施一定很多",
+          "B": "数据治理措施未产生题干所定义的有效结果",
+          "C": "部门没有采集数据",
+          "D": "数据准确率一定下降"
         },
         "correct_answer": "B",
         "explanation": "前件有效可推出两个结果至少一个成立；两个结果均被否定，可通过逆否命题否定‘有效’。",
@@ -1591,12 +1591,12 @@
       },
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-7",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-7",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "e1e484c9f46252e2cfdf9be90da503d1172a5b67594cc32ef3c9efde444432d6",
+        "content_hash": "03267447f3905f06ced8f85e2bcf742b10246b174ab2ce09c0e13293b33d8962",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1613,12 +1613,12 @@
         "is_demo": false,
         "question_type": "言语理解",
         "difficulty": "中等",
-        "stem": "促进青年就业不能只增加招聘信息，还要推动专业培养、实训内容和岗位标准有效衔接。该句主要强调：",
+        "stem": "数字政府不能只把线下流程搬到网上，还要围绕群众需求重塑事项、材料和部门协同。该句主要强调：",
         "options": {
-          "A": "招聘信息越多就业一定越好",
-          "B": "就业服务要加强人才培养与岗位需求匹配",
-          "C": "实训可以代替专业学习",
-          "D": "岗位标准应完全由学校决定"
+          "A": "所有线下服务都应取消",
+          "B": "数字政府建设要以需求推动流程再造",
+          "C": "平台数量决定服务水平",
+          "D": "技术采购可以代替部门协同"
         },
         "correct_answer": "B",
         "explanation": "文段通过转折或递进指出，解决问题不能依靠单一投入，而要形成需求、要素和流程之间的协同。",
@@ -1630,12 +1630,12 @@
       },
       {
         "schema_version": "1.0.0",
-        "id": "q-2026-12-01-8",
-        "date": "2026-12-01",
-        "generated_at": "2026-12-01T19:12:12+08:00",
+        "id": "q-2026-12-03-8",
+        "date": "2026-12-03",
+        "generated_at": "2026-12-03T01:51:06+08:00",
         "timezone": "Asia/Shanghai",
         "source_ids": [],
-        "content_hash": "29b23da7ba188876ae048ae88d6d129ede6f5d2bb502f9022cd1e584f773f9f2",
+        "content_hash": "4b2d3078835a260ecbf794735f5e7cb548208b2ed3df3ba5b8089b622c9380cd",
         "generation_status": "success",
         "validation_errors": [],
         "source_type": "original",
@@ -1652,15 +1652,15 @@
         "is_demo": false,
         "question_type": "数量关系",
         "difficulty": "中等",
-        "stem": "某项目三个指标权重分别为 20%、40%、40%，得分分别为 75、85、90，综合得分为：",
+        "stem": "某项目三个指标权重分别为 30%、30%、40%，得分分别为 80、90、75，综合得分为：",
         "options": {
-          "A": "83",
-          "B": "84",
-          "C": "85",
-          "D": "86"
+          "A": "79",
+          "B": "80",
+          "C": "81",
+          "D": "82"
         },
         "correct_answer": "C",
-        "explanation": "75×20%+85×40%+90×40%=85。",
+        "explanation": "80×30%+90×30%+75×40%=81。",
         "fastest_method": "各项分数乘权重后相加。",
         "traps": [
           "直接计算算术平均数"
@@ -1670,14 +1670,14 @@
     ],
     "shenlun": {
       "schema_version": "1.0.0",
-      "id": "shenlun-2026-12-01",
-      "date": "2026-12-01",
-      "generated_at": "2026-12-01T19:12:12+08:00",
+      "id": "shenlun-2026-12-03",
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T01:51:06+08:00",
       "timezone": "Asia/Shanghai",
       "source_ids": [
         "system-original"
       ],
-      "content_hash": "8ef9d4b4d0bbab1d96bffe9a12033b15e58dacf025b7a7fb7bcd6dc9d286ca3a",
+      "content_hash": "659b37d8962a9c8a137c8ae73dee918737d59c0fff5edc39a96d11ad675fbc0f",
       "generation_status": "success",
       "validation_errors": [],
       "current_affairs": [
