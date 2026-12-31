@@ -1,8 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T11:42:49+08:00",
+  "generated_at": "2027-01-01T01:57:35+08:00",
   "timezone": "Asia/Shanghai",
   "entries": [
+    {
+      "date": "2027-01-01",
+      "title": "2027-01-01 每日研判与公考学习看板",
+      "mode": "live",
+      "news_count": 8,
+      "deep_dive_count": 8,
+      "question_count": 8,
+      "market_status": "closed",
+      "path": "/daily/2027-01-01/"
+    },
     {
       "date": "2026-12-31",
       "title": "2026-12-31 每日研判与公考学习看板",
